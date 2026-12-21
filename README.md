@@ -23,6 +23,15 @@ Start the application from the project root:
 python main.py
 ```
 
+To download and inspect contract datasets directly:
+
+```bash
+python -m data.api.fetch_contracts
+```
+
+Downloaded files are cached under `data/cache/contracts/`. Contract data is loaded
+with Pandas as text so identifiers and codes are not changed during conversion.
+
 ## Tests
 
 Run the available test suite with:
